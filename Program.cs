@@ -1,4 +1,4 @@
-﻿Answer<Day1>(DayPart.Part1);
+﻿Answer<Day2>(DayPart.Part1);
 
 static void Answer<TDay> (DayPart dayPart) where TDay : IPuzzle
 {

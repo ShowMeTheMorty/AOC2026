@@ -3,8 +3,8 @@ public class Day1 : IPuzzle
 {
     public static string AnswerPart1()
     {
-      IEnumerable<int> itemIds = Utils.DeserialiseInput(
-          1, 1,
+      IEnumerable<int> itemIds = Utils.DeserialiseInputLines(
+          "1.txt",
           int.Parse
           );
 
@@ -25,8 +25,8 @@ public class Day1 : IPuzzle
 
     public static string AnswerPart2()
     {
-      IEnumerable<int> itemIds = Utils.DeserialiseInput(
-          1, 1,
+      IEnumerable<int> itemIds = Utils.DeserialiseInputLines(
+          "1.txt",
           int.Parse
           );
 
